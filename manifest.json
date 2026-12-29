@@ -1,0 +1,854 @@
+{
+  "name": "DataWorld Canada",
+  "mode": "Static browser application",
+  "assets": [
+    {
+      "key": "data/care.json",
+      "path": "data/care.json.bin",
+      "bytes": 61085,
+      "decoded": 229877,
+      "compression": "gzip",
+      "sha256": "c21079522836d5ef1cc9c73cf2bf4778e0dca24353afef00baaee5771fec4bb0"
+    },
+    {
+      "key": "data/cargo.json",
+      "path": "data/cargo.json.bin",
+      "bytes": 1053,
+      "decoded": 4895,
+      "compression": "gzip",
+      "sha256": "98fecd396557243c6edd71b39649c1ad53e57a68f3d3145cff1e65993fa1294e"
+    },
+    {
+      "key": "data/crossings.json",
+      "path": "data/crossings.json.bin",
+      "bytes": 2356,
+      "decoded": 6745,
+      "compression": "gzip",
+      "sha256": "353520cd2b9c4d80c6687223c8e3e65763d3aef6ee4ebd4f81d42343d86cc2b4"
+    },
+    {
+      "key": "data/dispatch.json",
+      "path": "data/dispatch.json.bin",
+      "bytes": 394954,
+      "decoded": 1338471,
+      "compression": "gzip",
+      "sha256": "d61a1392e328b791b509bd2651caef0f3c3f8be70bac35002a04064a156ad2fc"
+    },
+    {
+      "key": "data/events-bus.json",
+      "path": "data/events-bus.json.bin",
+      "bytes": 770281,
+      "decoded": 2712376,
+      "compression": "gzip",
+      "sha256": "31e1a1e5de6f296da7f44ca55c89af49f39843dba72fa7035464c557e3888a71"
+    },
+    {
+      "key": "data/events-metro.json",
+      "path": "data/events-metro.json.bin",
+      "bytes": 249261,
+      "decoded": 936256,
+      "compression": "gzip",
+      "sha256": "788fda2112a54d158eee712d0deb7d365d6cbe575adf5cc4adb90e513cc46a7f"
+    },
+    {
+      "key": "data/events-streetcar.json",
+      "path": "data/events-streetcar.json.bin",
+      "bytes": 190388,
+      "decoded": 661798,
+      "compression": "gzip",
+      "sha256": "856d1938857e07c7da697bf138fb63bd2b78a43ade8ab2be360ddadb2419684b"
+    },
+    {
+      "key": "data/finance.json",
+      "path": "data/finance.json.bin",
+      "bytes": 122661,
+      "decoded": 502221,
+      "compression": "gzip",
+      "sha256": "5d6075225622bcb6a9ce9688694cae6ae67693c2200d9880e29798201674cb0a"
+    },
+    {
+      "key": "data/housing.json",
+      "path": "data/housing.json.bin",
+      "bytes": 92479,
+      "decoded": 407639,
+      "compression": "gzip",
+      "sha256": "4707e17e218711b09077d2f20c293e5b5d3b277c81156004d2f25c26fa62c435"
+    },
+    {
+      "key": "data/jobs.json",
+      "path": "data/jobs.json.bin",
+      "bytes": 459507,
+      "decoded": 2070740,
+      "compression": "gzip",
+      "sha256": "ced7b0bdcae1d3d3e0ab6849e873ffd7e0388197374fe7a5548ac4cf8af49675"
+    },
+    {
+      "key": "data/market.json",
+      "path": "data/market.json.bin",
+      "bytes": 342800,
+      "decoded": 931999,
+      "compression": "gzip",
+      "sha256": "fe0e8f226174ba626b6f01630db356aa6c3acc338796c29832ddba0c511c3166"
+    },
+    {
+      "key": "data/quay.json",
+      "path": "data/quay.json.bin",
+      "bytes": 86842,
+      "decoded": 228700,
+      "compression": "gzip",
+      "sha256": "8aa4707d74156fa2be4ea8367207812adae4fd8a9d86a8e5538b237e137b9149"
+    },
+    {
+      "key": "data/signals.json",
+      "path": "data/signals.json.bin",
+      "bytes": 2885,
+      "decoded": 12884,
+      "compression": "gzip",
+      "sha256": "8192810edf00d40ba50be16c2aa73d989b25ddd7c895be6084cad8a12ea320c6"
+    },
+    {
+      "key": "data/study.json",
+      "path": "data/study.json.bin",
+      "bytes": 735,
+      "decoded": 2853,
+      "compression": "gzip",
+      "sha256": "ccf054097076fff3b528284c2b6de8b3f3bab0a5e4086a55c54224dc2fe4782f"
+    },
+    {
+      "key": "data/territory.json",
+      "path": "data/territory.json.bin",
+      "bytes": 26437,
+      "decoded": 66217,
+      "compression": "gzip",
+      "sha256": "e649b1c44d6351e3b0d2fda21520fb9640dcbf0e46aeee6d0820e0e18a59cd08"
+    },
+    {
+      "key": "data/timetable.json",
+      "path": "data/timetable.json.bin",
+      "bytes": 11260,
+      "decoded": 97404,
+      "compression": "gzip",
+      "sha256": "4bb8914da2f6af2f2677f8b42ee0ebfe8036b0c1e0a6dd26eccdf1ec243e6a6b"
+    },
+    {
+      "key": "data/toronto.json",
+      "path": "data/toronto.json.bin",
+      "bytes": 182047,
+      "decoded": 557101,
+      "compression": "gzip",
+      "sha256": "f011b0bfe9cee78f44f3300d079ed4ee1fc23c390f85aaebbba0a6606dc54d58"
+    },
+    {
+      "key": "data/trade-nodes.json",
+      "path": "data/trade-nodes.json.bin",
+      "bytes": 537,
+      "decoded": 818,
+      "compression": "gzip",
+      "sha256": "9d12d11a090f84e6d3f5bd1310bfe59490f792ed0726500f6b8c29919bce278d"
+    },
+    {
+      "key": "data/partners.json",
+      "path": "data/partners.json.bin",
+      "bytes": 356884,
+      "decoded": 811948,
+      "compression": "gzip",
+      "sha256": "b95015e6021f9a053679667004cffd7388edcc3e6c7725e28631480c9fd0f2da"
+    },
+    {
+      "key": "data/trade.json",
+      "path": "data/trade.json.bin",
+      "bytes": 301115,
+      "decoded": 751251,
+      "compression": "gzip",
+      "sha256": "f3d13867c6233561205f87231e6918a098829beb3e701c9a0674ab203ba9f239"
+    },
+    {
+      "key": "data/transit-peak.json",
+      "path": "data/transit-peak.json.bin",
+      "bytes": 8939,
+      "decoded": 36730,
+      "compression": "gzip",
+      "sha256": "ba69096db7ce06ce843d99342b72e9347590f85c67c00962ee0dc210bf52ab0d"
+    },
+    {
+      "key": "data/transit.json",
+      "path": "data/transit.json.bin",
+      "bytes": 15283,
+      "decoded": 68755,
+      "compression": "gzip",
+      "sha256": "228b58bcedb6d7cd1fe5e7f6c8f293731663bbc639f237acdbae63e6efdb2960"
+    },
+    {
+      "key": "data/nlp/care.json",
+      "path": "data/nlp/care.json.bin",
+      "bytes": 21499,
+      "decoded": 86046,
+      "compression": "gzip",
+      "sha256": "fb77edfc5967376b20ae3917de6788dfa59a1d27a7ac07d79d664bf3f86f644d"
+    },
+    {
+      "key": "data/nlp/finance.json",
+      "path": "data/nlp/finance.json.bin",
+      "bytes": 18723,
+      "decoded": 72238,
+      "compression": "gzip",
+      "sha256": "c8ddc380b31f6423113ec4669f81474f18d70ddf8d4dcce54e7061adcfcb127f"
+    },
+    {
+      "key": "data/nlp/housing.json",
+      "path": "data/nlp/housing.json.bin",
+      "bytes": 36893,
+      "decoded": 142311,
+      "compression": "gzip",
+      "sha256": "4739d9a7293aa1e475089540b59a4bab7ae5234fda48621ff8a70c871e723085"
+    },
+    {
+      "key": "data/nlp/jobs.json",
+      "path": "data/nlp/jobs.json.bin",
+      "bytes": 42563,
+      "decoded": 173651,
+      "compression": "gzip",
+      "sha256": "47c1190488b318579761d2ec3a31da4e1c76163fc2dcf2bce37e91310ebcd3a8"
+    },
+    {
+      "key": "data/nlp/market.json",
+      "path": "data/nlp/market.json.bin",
+      "bytes": 26290,
+      "decoded": 100821,
+      "compression": "gzip",
+      "sha256": "98ab1611dd04967d418d3686f6afc31f5f756e903a79ccd8747075beb34c1efb"
+    },
+    {
+      "key": "data/nlp/trade.json",
+      "path": "data/nlp/trade.json.bin",
+      "bytes": 18179,
+      "decoded": 71440,
+      "compression": "gzip",
+      "sha256": "0ee0e4a935e3e0d8b48eab10d260872670b6d1aebba120ce098268383f6f1d1b"
+    },
+    {
+      "key": "data/nlp/transit.json",
+      "path": "data/nlp/transit.json.bin",
+      "bytes": 33910,
+      "decoded": 138810,
+      "compression": "gzip",
+      "sha256": "a5cdd4593f38cb127328cdb8ef7a164618913deedb79553544741c1ad275f7ad"
+    },
+    {
+      "key": "assets/steel.hdr",
+      "path": "assets/steel.hdr.bin",
+      "bytes": 1618207,
+      "decoded": 1840705,
+      "compression": "gzip",
+      "sha256": "9256ec6efbb8820db4f796cea0cee6e6c91179fb9b20e059e04cdbf65355a2b5"
+    },
+    {
+      "key": "assets/garden.bin",
+      "path": "assets/garden.bin.bin",
+      "bytes": 433130,
+      "decoded": 584078,
+      "compression": "gzip",
+      "sha256": "9f23976e952c259b5eccbd7e418ce3d8cc4f65061c78cba1dff1aee87cfdbcb4"
+    },
+    {
+      "key": "assets/boughs.bin",
+      "path": "assets/boughs.bin",
+      "bytes": 120498,
+      "decoded": 120498,
+      "compression": "identity",
+      "sha256": "0be04e917ed95a95ae72e1faf12f8355489138cca420640410d38a9061bcdd5c"
+    },
+    {
+      "key": "assets/commuters.bin",
+      "path": "assets/commuters.bin",
+      "bytes": 247138,
+      "decoded": 247138,
+      "compression": "identity",
+      "sha256": "6a7eaf0e1703d22b1bc68fbc1e138144b8c5ff9519de4528985f387b14f9cf5f"
+    },
+    {
+      "key": "assets/grove.bin",
+      "path": "assets/grove.bin.bin",
+      "bytes": 64470,
+      "decoded": 82962,
+      "compression": "gzip",
+      "sha256": "ab2c758db76c3d3328ca76638f5e8601d4c56eb81cd25288bb0ea7b98c2ba72c"
+    },
+    {
+      "key": "assets/northshore.bin",
+      "path": "assets/northshore.bin.bin",
+      "bytes": 222815,
+      "decoded": 438330,
+      "compression": "gzip",
+      "sha256": "5089abc4a648d6c2b9a6a4bc20f942080944eaec0ad7f2b8574869a94ecf6bba"
+    },
+    {
+      "key": "assets/swell.webp",
+      "path": "assets/swell.webp",
+      "bytes": 169424,
+      "decoded": 169424,
+      "compression": "identity",
+      "sha256": "6c3efbfffc418b32ab4d907493b94ee63eda8d195d0823fe99db74b52dedc4c5"
+    },
+    {
+      "key": "assets/leaf.webp",
+      "path": "assets/leaf.webp",
+      "bytes": 143642,
+      "decoded": 143642,
+      "compression": "identity",
+      "sha256": "76e7266b0a0c783f2ac79b9139f6401a6b0c2548685d7b350cf8d4853ee64e25"
+    },
+    {
+      "key": "assets/berry.webp",
+      "path": "assets/berry.webp",
+      "bytes": 67400,
+      "decoded": 67400,
+      "compression": "identity",
+      "sha256": "97698dd7c7f805fed2851ddaa2c6b5ed370d4c324060b4027845e80553d349ac"
+    },
+    {
+      "key": "assets/rye.webp",
+      "path": "assets/rye.webp",
+      "bytes": 140178,
+      "decoded": 140178,
+      "compression": "identity",
+      "sha256": "a74e8578bb3c4ba5fc7b74d1b3f28de74550330a199f2857464090280c8041d4"
+    },
+    {
+      "key": "assets/cedar.webp",
+      "path": "assets/cedar.webp",
+      "bytes": 58858,
+      "decoded": 58858,
+      "compression": "identity",
+      "sha256": "27e35666811ca57d4097e76a52d7951417b6f967fbc75bdc714b4350a4f986b2"
+    },
+    {
+      "key": "assets/relief.webp",
+      "path": "assets/relief.webp",
+      "bytes": 566208,
+      "decoded": 566208,
+      "compression": "identity",
+      "sha256": "37176e567324079f57fb8c0e2101401ab54add440981ad0b22530d6a94a2a831"
+    },
+    {
+      "key": "assets/paving/road-c.webp",
+      "path": "assets/paving/road-c.webp",
+      "bytes": 473546,
+      "decoded": 473546,
+      "compression": "identity",
+      "sha256": "556ece915d870e20a9798ef69664f4f10139b5062df2d19f8cfea8b0733b6a8b"
+    },
+    {
+      "key": "assets/road-n.jpg",
+      "path": "assets/road-n.jpg",
+      "bytes": 1240122,
+      "decoded": 1240122,
+      "compression": "identity",
+      "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+    },
+    {
+      "key": "assets/paving/road-r.webp",
+      "path": "assets/paving/road-r.webp",
+      "bytes": 256702,
+      "decoded": 256702,
+      "compression": "identity",
+      "sha256": "d7c15da8c7918d1f88bd71605cd0fa980dfae433604978aee5ce86d38d96be2d"
+    },
+    {
+      "key": "assets/paving/slab-c.webp",
+      "path": "assets/paving/slab-c.webp",
+      "bytes": 437826,
+      "decoded": 437826,
+      "compression": "identity",
+      "sha256": "df0c94c7afe8957505b1822b9ad63edc09c9bafcd21134e98cf2518a7b52102b"
+    },
+    {
+      "key": "assets/paving/slab-n.webp",
+      "path": "assets/paving/slab-n.webp",
+      "bytes": 581888,
+      "decoded": 581888,
+      "compression": "identity",
+      "sha256": "476423df6657f849d525d8b3aad875a22f01f43dbbc672c936f1a298a7b01310"
+    },
+    {
+      "key": "assets/paving/slab-r.webp",
+      "path": "assets/paving/slab-r.webp",
+      "bytes": 59282,
+      "decoded": 59282,
+      "compression": "identity",
+      "sha256": "56589a072b9ab71443b653a174594eea7f9a276c76751012599f76c321b3ca4f"
+    },
+    {
+      "key": "assets/paving/cast-c.webp",
+      "path": "assets/paving/cast-c.webp",
+      "bytes": 124594,
+      "decoded": 124594,
+      "compression": "identity",
+      "sha256": "f0bdc051940691012a72e6904995bae4430b15637aee1a7ae88abecc7510a72f"
+    },
+    {
+      "key": "assets/paving/cast-n.webp",
+      "path": "assets/paving/cast-n.webp",
+      "bytes": 453534,
+      "decoded": 453534,
+      "compression": "identity",
+      "sha256": "10c5a4a6f9ef618992a7a306c1ca0d0049a10b31933f0835958169fb8ff8e96e"
+    },
+    {
+      "key": "assets/paving/cast-r.webp",
+      "path": "assets/paving/cast-r.webp",
+      "bytes": 90522,
+      "decoded": 90522,
+      "compression": "identity",
+      "sha256": "3772aa092165ff0e7bcea62f6dd73152c39e3470d9e3008b814da0c2364f1dac"
+    },
+    {
+      "key": "assets/paving/brick-c.webp",
+      "path": "assets/paving/brick-c.webp",
+      "bytes": 266258,
+      "decoded": 266258,
+      "compression": "identity",
+      "sha256": "6e0c51b652b19909166f001d69eda3ccbf3461f9a23e7c9d6a60f211b9232912"
+    },
+    {
+      "key": "assets/brick-n.jpg",
+      "path": "assets/brick-n.jpg",
+      "bytes": 295279,
+      "decoded": 295279,
+      "compression": "identity",
+      "sha256": "8afbe3919308b168a6b7235fe7b930f670cfffa1a34de39ee790d55c9d7bda09"
+    },
+    {
+      "key": "assets/paving/brick-r.webp",
+      "path": "assets/paving/brick-r.webp",
+      "bytes": 55442,
+      "decoded": 55442,
+      "compression": "identity",
+      "sha256": "ba5a9e30f9eaa344eff53b62400aee36498c111502eecab63047d471aeca841a"
+    },
+    {
+      "key": "assets/grove-c.jpg",
+      "path": "assets/grove-c.jpg",
+      "bytes": 248295,
+      "decoded": 248295,
+      "compression": "identity",
+      "sha256": "caaecab9ab8f630c3814e0ba02b76f73dafcf972333545e2d3fff52f3eae5c90"
+    },
+    {
+      "key": "assets/grove-n.jpg",
+      "path": "assets/grove-n.jpg",
+      "bytes": 48888,
+      "decoded": 48888,
+      "compression": "identity",
+      "sha256": "01c789cbfd6cf7bd56ba6fa4bfeb089d7cd7dc5e02e792a7ceb03b804cbaecdf"
+    },
+    {
+      "key": "assets/dock-c.webp",
+      "path": "assets/dock-c.webp",
+      "bytes": 64054,
+      "decoded": 64054,
+      "compression": "identity",
+      "sha256": "4f062d573f6c2bba0a562190e7bef056b1704154d63a75b59396ee851d6ee560"
+    },
+    {
+      "key": "assets/dock-n.webp",
+      "path": "assets/dock-n.webp",
+      "bytes": 13724,
+      "decoded": 13724,
+      "compression": "identity",
+      "sha256": "405beef43aececd75cfdce4657a005a4aac7f8cafe03adbd98b1c8a28f412ffa"
+    },
+    {
+      "key": "assets/dock-r.webp",
+      "path": "assets/dock-r.webp",
+      "bytes": 4610,
+      "decoded": 4610,
+      "compression": "identity",
+      "sha256": "05cb77dfbd99d1a5b8aff3f7d32145876163c6306cb43666e5d4f72f833c1691"
+    },
+    {
+      "key": "assets/turf-c.webp",
+      "path": "assets/turf-c.webp",
+      "bytes": 357244,
+      "decoded": 357244,
+      "compression": "identity",
+      "sha256": "c2fccaa608da5d5e2ee6960ac28be3c351ffdcb56ddf2186b51ba37dee76dd21"
+    },
+    {
+      "key": "assets/turf-n.webp",
+      "path": "assets/turf-n.webp",
+      "bytes": 93386,
+      "decoded": 93386,
+      "compression": "identity",
+      "sha256": "0e3e892b7252193590a4e876feb80fde06bf844166a2aedeb5fd70ae39a60a51"
+    },
+    {
+      "key": "assets/turf-r.webp",
+      "path": "assets/turf-r.webp",
+      "bytes": 19528,
+      "decoded": 19528,
+      "compression": "identity",
+      "sha256": "17bedefa85380b0ed2f6e00e67d3982123245704bf53155fdb36ca6cdbc62f86"
+    },
+    {
+      "key": "assets/places/care.webp",
+      "path": "assets/places/care.webp",
+      "bytes": 27926,
+      "decoded": 27926,
+      "compression": "identity",
+      "sha256": "2da074d5951dc3c4f498321e1574895d485cd7a6158cac4fda3d6f321a1e74ce"
+    },
+    {
+      "key": "assets/places/finance.webp",
+      "path": "assets/places/finance.webp",
+      "bytes": 71512,
+      "decoded": 71512,
+      "compression": "identity",
+      "sha256": "c9249605d9a22edfcd4dce75784fd154fe92b36e3b07f1df40a94e108de4e032"
+    },
+    {
+      "key": "assets/places/housing.webp",
+      "path": "assets/places/housing.webp",
+      "bytes": 79674,
+      "decoded": 79674,
+      "compression": "identity",
+      "sha256": "b5430f0f498e95476d657025094fc7e28f3d26b37489531997e6d8460bc4a0b8"
+    },
+    {
+      "key": "assets/places/jobs.webp",
+      "path": "assets/places/jobs.webp",
+      "bytes": 74608,
+      "decoded": 74608,
+      "compression": "identity",
+      "sha256": "3b448d901f69af2a4eef14657ca7cfe00b0e19a4c329ece0e6558c5f16ab8dca"
+    },
+    {
+      "key": "assets/places/market.webp",
+      "path": "assets/places/market.webp",
+      "bytes": 72450,
+      "decoded": 72450,
+      "compression": "identity",
+      "sha256": "08549f7a3053db8247e414c87300d30c634aa9e1e857b76acd5bc0b4db505633"
+    },
+    {
+      "key": "assets/places/trade.webp",
+      "path": "assets/places/trade.webp",
+      "bytes": 78920,
+      "decoded": 78920,
+      "compression": "identity",
+      "sha256": "b3a6fe1986177d27955e4c79739fc2537e7850db9030461ad819ff25f5222c02"
+    },
+    {
+      "key": "assets/places/transit.webp",
+      "path": "assets/places/transit.webp",
+      "bytes": 95862,
+      "decoded": 95862,
+      "compression": "identity",
+      "sha256": "02efb30fead858466e464621eaaaa7d559a698f99bef3503e492039aab525439"
+    },
+    {
+      "key": "assets/places/prediction.webp",
+      "path": "assets/places/prediction.webp",
+      "bytes": 176390,
+      "decoded": 176390,
+      "compression": "identity",
+      "sha256": "6a8b1d4d81cd3504ca94258643d11e9384447b73613d14dd3bbb516f77588045"
+    },
+    {
+      "key": "assets/alex.mesh",
+      "path": "assets/alex.mesh",
+      "bytes": 371580,
+      "decoded": 371580,
+      "compression": "identity",
+      "sha256": "c72125c5ed74e336094697bb044b683e778b9fff8287dde94ff351682d427c57"
+    },
+    {
+      "key": "assets/sasha.mesh",
+      "path": "assets/sasha.mesh",
+      "bytes": 426940,
+      "decoded": 426940,
+      "compression": "identity",
+      "sha256": "c5ee5c3272b2cd8ef886f7d3ec5a29f29d96efeaecd6331eccf7470d0e64ed39"
+    },
+    {
+      "key": "assets/taylor.mesh",
+      "path": "assets/taylor.mesh",
+      "bytes": 474239,
+      "decoded": 474239,
+      "compression": "identity",
+      "sha256": "2b2bbf391506c9ab9321ff55296596208f967b4b2788b84767e7948dcb9e6a33"
+    },
+    {
+      "key": "assets/max.mesh",
+      "path": "assets/max.mesh",
+      "bytes": 371818,
+      "decoded": 371818,
+      "compression": "identity",
+      "sha256": "1495dff199f8142b54dfb2b9b9addaf79714d87e353acd200cc52109b910429b"
+    },
+    {
+      "key": "assets/rhea.mesh",
+      "path": "assets/rhea.mesh",
+      "bytes": 381655,
+      "decoded": 381655,
+      "compression": "identity",
+      "sha256": "9d16ccc3e3b35fe610be153815f3e7117fb7069df3686bf38b13e0e66e754c6a"
+    },
+    {
+      "key": "assets/nico.mesh",
+      "path": "assets/nico.mesh",
+      "bytes": 328137,
+      "decoded": 328137,
+      "compression": "identity",
+      "sha256": "6e9e25f22810fc56e6f0232163f89980edccbd820b02d16d8dbc250538a9d0fb"
+    },
+    {
+      "key": "assets/eyes.webp",
+      "path": "assets/eyes.webp",
+      "bytes": 4956,
+      "decoded": 4956,
+      "compression": "identity",
+      "sha256": "54c4391cd0304c3611bff3d091d19f3b212e3b67c6e8b5c13f6e2180f188fc9e"
+    },
+    {
+      "key": "assets/normal-female_casualsuit01.webp",
+      "path": "assets/normal-female_casualsuit01.webp",
+      "bytes": 21090,
+      "decoded": 21090,
+      "compression": "identity",
+      "sha256": "d107358e68db0a14386ea1ab46e23c0d035daffbafca25b48557dfe96371fd36"
+    },
+    {
+      "key": "assets/normal-female_elegantsuit01.webp",
+      "path": "assets/normal-female_elegantsuit01.webp",
+      "bytes": 28722,
+      "decoded": 28722,
+      "compression": "identity",
+      "sha256": "c9eca8337b6bccb75f9c7cf8f54d38e0875ab3b11bfea382b705e4c90dcd2552"
+    },
+    {
+      "key": "assets/normal-female_sportsuit01.webp",
+      "path": "assets/normal-female_sportsuit01.webp",
+      "bytes": 9584,
+      "decoded": 9584,
+      "compression": "identity",
+      "sha256": "fce06531e92c08bf9be2e2ef22583543bf085d4de731dc993a458fee8962929a"
+    },
+    {
+      "key": "assets/normal-male_casualsuit01.webp",
+      "path": "assets/normal-male_casualsuit01.webp",
+      "bytes": 49452,
+      "decoded": 49452,
+      "compression": "identity",
+      "sha256": "e5cdb9f1808e711fc1c51e9eb2d0cb198b9061dd157fd0d6ae88b43a06c6d7c9"
+    },
+    {
+      "key": "assets/normal-male_casualsuit04.webp",
+      "path": "assets/normal-male_casualsuit04.webp",
+      "bytes": 22390,
+      "decoded": 22390,
+      "compression": "identity",
+      "sha256": "019df8db645322a6ac7102f270266274779103d587fb7fe4aab27b57cd1a4b4d"
+    },
+    {
+      "key": "assets/normal-male_casualsuit05.webp",
+      "path": "assets/normal-male_casualsuit05.webp",
+      "bytes": 30296,
+      "decoded": 30296,
+      "compression": "identity",
+      "sha256": "d3ee66285f83c7bef38d0dbddd9c24da9bcc669ac184f104070d94f9a512abf2"
+    },
+    {
+      "key": "assets/skin-young_african_female.webp",
+      "path": "assets/skin-young_african_female.webp",
+      "bytes": 31024,
+      "decoded": 31024,
+      "compression": "identity",
+      "sha256": "83fb8f2d0a490a095c5698e6fe3765838018583e154946b9c05dd0adec7fd64c"
+    },
+    {
+      "key": "assets/skin-young_asian_male.webp",
+      "path": "assets/skin-young_asian_male.webp",
+      "bytes": 155608,
+      "decoded": 155608,
+      "compression": "identity",
+      "sha256": "4d11d1fefb8140c8b6d78086277a66f8602de47129308b88e715d3cf7d0f50d1"
+    },
+    {
+      "key": "assets/skin-young_caucasian_female.webp",
+      "path": "assets/skin-young_caucasian_female.webp",
+      "bytes": 55140,
+      "decoded": 55140,
+      "compression": "identity",
+      "sha256": "cfeb9c1f456785623f4d577dbb94517f106461bbea7470d490035a16482f7d86"
+    },
+    {
+      "key": "assets/skin-young_caucasian_male.webp",
+      "path": "assets/skin-young_caucasian_male.webp",
+      "bytes": 49292,
+      "decoded": 49292,
+      "compression": "identity",
+      "sha256": "656da11440bd5bae279204452147fa94004babc69316e247d319c1d31e0b85c0"
+    },
+    {
+      "key": "assets/wear-bob01.webp",
+      "path": "assets/wear-bob01.webp",
+      "bytes": 157824,
+      "decoded": 157824,
+      "compression": "identity",
+      "sha256": "601f481b08b175a0506834b5466620e198071d36fdf5bc7ce0cc022dd4957be9"
+    },
+    {
+      "key": "assets/wear-eyebrow005.webp",
+      "path": "assets/wear-eyebrow005.webp",
+      "bytes": 29772,
+      "decoded": 29772,
+      "compression": "identity",
+      "sha256": "3487b2a6a9e903c6d732f4fc36f22e71d56ce1db8a6062b74c9309e4dab32f34"
+    },
+    {
+      "key": "assets/wear-eyebrow006.webp",
+      "path": "assets/wear-eyebrow006.webp",
+      "bytes": 9628,
+      "decoded": 9628,
+      "compression": "identity",
+      "sha256": "38284a643ec47fdc2d63a31c779298ed882c64b8edbf13ee7e3bf0ef9a189181"
+    },
+    {
+      "key": "assets/wear-eyebrow009.webp",
+      "path": "assets/wear-eyebrow009.webp",
+      "bytes": 78242,
+      "decoded": 78242,
+      "compression": "identity",
+      "sha256": "455baa5c77d033cbb27e01067cd785a2c73721f3e387378ec6db431deae5fe2c"
+    },
+    {
+      "key": "assets/wear-female_casualsuit01.webp",
+      "path": "assets/wear-female_casualsuit01.webp",
+      "bytes": 104812,
+      "decoded": 104812,
+      "compression": "identity",
+      "sha256": "63586ba9c9cd6a591e94cfbaddf706c042593df4fc011e7a03d92be47736888c"
+    },
+    {
+      "key": "assets/wear-female_elegantsuit01.webp",
+      "path": "assets/wear-female_elegantsuit01.webp",
+      "bytes": 83384,
+      "decoded": 83384,
+      "compression": "identity",
+      "sha256": "475deadba89f1267da8da678105336e0b9209741406d79ecda8177fef2e2d350"
+    },
+    {
+      "key": "assets/wear-female_sportsuit01.webp",
+      "path": "assets/wear-female_sportsuit01.webp",
+      "bytes": 50480,
+      "decoded": 50480,
+      "compression": "identity",
+      "sha256": "2f4e58fff1574ec7d22b40c95146fe36d6222c7d009f7e464833110a939e7cbb"
+    },
+    {
+      "key": "assets/wear-male_casualsuit01.webp",
+      "path": "assets/wear-male_casualsuit01.webp",
+      "bytes": 74542,
+      "decoded": 74542,
+      "compression": "identity",
+      "sha256": "ce1fd3bd2b739b3322d5f4f13cfead088f29b4bec439ed562f21f51793adc7b5"
+    },
+    {
+      "key": "assets/wear-male_casualsuit04.webp",
+      "path": "assets/wear-male_casualsuit04.webp",
+      "bytes": 88728,
+      "decoded": 88728,
+      "compression": "identity",
+      "sha256": "32d8d704697ade012d194ba8429a298f45353fcc52397ce656271fb09f798d53"
+    },
+    {
+      "key": "assets/wear-male_casualsuit05.webp",
+      "path": "assets/wear-male_casualsuit05.webp",
+      "bytes": 82186,
+      "decoded": 82186,
+      "compression": "identity",
+      "sha256": "4d598b124a11a23e2f6caf418111613dcf95287a2708e9fe0de6a22ea2bbb7de"
+    },
+    {
+      "key": "assets/wear-ponytail01.webp",
+      "path": "assets/wear-ponytail01.webp",
+      "bytes": 290626,
+      "decoded": 290626,
+      "compression": "identity",
+      "sha256": "ee550b7e7269be0fc67f7f2d83b1033d6973c2a98646d41914e0f52cee917661"
+    },
+    {
+      "key": "assets/wear-shoes01.webp",
+      "path": "assets/wear-shoes01.webp",
+      "bytes": 40648,
+      "decoded": 40648,
+      "compression": "identity",
+      "sha256": "24296c8e85afb361cb5c81bf3274602c57f56215f5cf73f96e5a2eeb65496a21"
+    },
+    {
+      "key": "assets/wear-shoes03.webp",
+      "path": "assets/wear-shoes03.webp",
+      "bytes": 10370,
+      "decoded": 10370,
+      "compression": "identity",
+      "sha256": "56a71f4bb1610479284c10b9f1082d2dfec19b7c58a780fd1be85e570566ee0e"
+    },
+    {
+      "key": "assets/wear-shoes05.webp",
+      "path": "assets/wear-shoes05.webp",
+      "bytes": 40560,
+      "decoded": 40560,
+      "compression": "identity",
+      "sha256": "b3f97808cfe299ce5210acfef58786899bcb1eece1a4e3d9db536a591120d829"
+    },
+    {
+      "key": "assets/wear-short01.webp",
+      "path": "assets/wear-short01.webp",
+      "bytes": 357240,
+      "decoded": 357240,
+      "compression": "identity",
+      "sha256": "2507e1edb00b3cf83cc98efa2b02edb6277cae0d7d532ebd86ab7315971d05d7"
+    },
+    {
+      "key": "assets/wear-short02.webp",
+      "path": "assets/wear-short02.webp",
+      "bytes": 151694,
+      "decoded": 151694,
+      "compression": "identity",
+      "sha256": "3c137c3309fbe877db86290257c4a79d8ba6aec5f708cb624920b04cc8256cc1"
+    }
+  ],
+  "entry": [
+    {
+      "path": "index.html",
+      "bytes": 20461,
+      "sha256": "2c54b98f84042b8a7c1cc730bac71f016a619670c84747c08baf7cbb8782ef6b"
+    },
+    {
+      "path": "city.js",
+      "bytes": 2707439,
+      "sha256": "f9f6cc4197f0af607fff33fcd7ce80bf80944a3cd2910d460e6aefac29e25036"
+    },
+    {
+      "path": "style.css",
+      "bytes": 196637,
+      "sha256": "74523d5d834b8f2f2e17b474edb4187e12e99e15174c99a39f68ceed9f37961f"
+    },
+    {
+      "path": "assets/geist.woff2",
+      "bytes": 29400,
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+    },
+    {
+      "path": "assets/geist-mono.woff2",
+      "bytes": 23128,
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc"
+    },
+    {
+      "path": "assets/newsreader.woff2",
+      "bytes": 58084,
+      "sha256": "62981321d9a3cc7a61a73792729043703fd6112da86e8ec848bb57f088578757"
+    }
+  ]
+}

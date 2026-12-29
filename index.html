@@ -1,0 +1,163 @@
+<!doctype html><html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=3,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0c171e">
+<title>DataWorld Canada · City of Decisions</title>
+<meta name="description" content="Can you buy groceries and still afford the ride home? Explore a 3D city, compare two commutes and test your decisions with Canadian data.">
+<link rel="canonical" href="https://sglpoint.github.io/DataWorld/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://sglpoint.github.io/DataWorld/">
+<meta property="og:title" content="DataWorld Canada · City of Decisions">
+<meta property="og:description" content="Can you buy groceries and still afford the ride home? Explore a 3D city, compare two commutes and test your decisions with Canadian data.">
+<meta property="og:image" content="https://sglpoint.github.io/DataWorld/commute.jpg">
+<meta property="og:image:width" content="1536"><meta property="og:image:height" content="864">
+<meta property="og:image:alt" content="A split-screen race to work on the 35 Jane and 935 Jane Express buses.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='50' height='50' rx='10' fill='%23df423b'/%3E%3Cpath fill='white' d='m25 5 5 9 5-3-3 13 8-7 1 5 5 1-9 9 1 5-12-2v10h-2V35l-12 2 1-5-9-9 5-1 1-5 8 7-3-13 5 3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=74523d5d834b">
+</head><body>
+<main id="world"><canvas tabindex="0" id="stage" aria-label="Walkable Canadian data city"></canvas><div id="hud"></div><div id="layer"></div><div id="modal"></div><div id="load" role="status"><div class="inlet">
+<svg viewBox="0 0 520 174" aria-hidden="true" class="arrival">
+ <defs>
+  <linearGradient id="dawn" x2="0%" y2="100%"><stop stop-color="#ffd797"/><stop offset="1" stop-color="#ff7963"/></linearGradient>
+  <linearGradient id="waterfront"><stop stop-color="#789c9e" stop-opacity="0"/><stop offset=".45" stop-color="#afcdcc"/><stop offset=".71" stop-color="#ffbe81"/><stop offset="1" stop-color="#5898ad" stop-opacity="0"/></linearGradient>
+  <pattern id="grid-windows" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M1 4h1.5" stroke="#a3cbcc" stroke-width="1.1" opacity=".7"/></pattern>
+ </defs>
+ <g class="firstLight">
+  <circle cx="363" cy="68" r="49" fill="url(#dawn)"/>
+  <circle cx="363" cy="68" r="55" stroke="#ecbb86" stroke-width=".6" opacity=".55" fill="none"/>
+ </g>
+ <path d="M30 121l42-31 14 6 30-21 8 4 10-7 16 4 24-22 10-3 8-8 12 9 4-1 22 23 12-6 21 13 16-19 5 3 28-21 9 7 4-1 24 26 7-2 20 14 35-18 33 30 8-1 34 22Z" fill="#365863"/>
+ <path fill="#b6d3cf" d="M155 72l18-18 10-4 8-8 11 8 6 1 15 16-14-8-1 5-11-8 3 7-9-13-7 10-1-4-6 1-7 9 1-5zm112 6 13-16 4 2 28-21 11 8 3-1 16 20-20-13 3 6-12-11-2 8-3-9-15 15-4-1-9 6-2-3Z"/>
+ <path d="M29 115 83 90l36 11 64-23 21 5 16-5 23 14 31-6 44-17 11 6 10-2 14 7 8-1 35 16 29-20 12 6 12-4 36 35 9 11H21Z" fill="#244652"/>
+ <path d="m216 121 52-19 22 2 21-10 16 2 34-9 23 9 23-8 29 8 21-2 34 29z" fill="#183645"/>
+ <g fill="#163646" stroke="#8db7bd" stroke-width=".85">
+  <path d="M36 123v-9h36V95h11V80h16v43m-1-13v-7h14V78h5v-7h7v7h3v31h4V65h16v46m-4 4V97h19V85h11v28m-1-6h12V97h12v21m10-3V82h6V65l11-5v58m0-14h6v-5h10v21m-36 3v-39l-5-4v-4h4v-4h5v4h4v4l-5 4v39"/>
+  <path d="M205 64v9m-66-16v8m-4 4h9m-45 16H84M76 98v18m129-38h6m-10 0h4m11-8v28" fill="none"/>
+  <path d="M61 124v-14h27v-7h17v13h23v-16h10v9h12V97h12v15h16v-5h15v6h24v-7h14v9h20v-6h12v14" stroke="#b5d3cc"/>
+ </g>
+ <path d="M85 90h12v13H85zm30-10h11v28h-11zm20-8h10v21h-10zm81-1h7v32h-7zm-56 27h-9v11h9z" fill="url(#grid-windows)"/>
+ <path d="M25 125h250l-15-6h-40l-6-4h-40l-6-3h-36l-8 6H80l-17-3z" fill="#0c202b"/>
+ <g stroke="#fac181" stroke-width="1.3"><path d="M105 121h11m-25 0h8m54 0h32m-44 0h5m63 0h22m-28 0h2m-93-30h4m-26 5h4m43-19h3m77 14h3m23 31h17M83 108h6m71-15h3"/></g>
+ <g fill="none" stroke="#abc5c2" stroke-width="1.05">
+  <path d="M338 116q24-3 37-40 14 41 62 41 24-1 45-9m-111 17V76h7v49m-7-39h7m-7 5h7m-7 21h7M326 119l153-12m-151 15 151-13M385 94v20m6-12v11m7-5v5m8-1v1m-42-15v18m-6-9v10m-6-6v6m70-7v14m25-16v16"/>
+  <path d="M364 102q4-5 7 0M113 41q7-5 14 3 5-8 13-6m95-10q4-4 9 1 4-6 8-4m-119 8q5-3 8 1 3-5 7-4"/>
+ </g>
+ <path d="M406 124l15-5h18l8-6 9 1 5-7 5 2 7-6 22 21z" fill="#18333d"/>
+ <path d="M7 125h507" stroke="url(#waterfront)" stroke-width="2"/>
+ <path d="M16 130h72m12-1h22m21 1h39m6 2h12m176 0h27m3 0h59m-230 6h17m200-1h18M83 134h15m23 0h38m32 7h19m-52 0h6m89 6h33m67 1h15m-248 0h36m44 4h42m34 8h41m95-21h75m-246-8h87m-227 0h55" stroke="url(#waterfront)" opacity=".66" fill="none"/>
+ <path d="M323 129h77m-61 3h37m-12 4h21m-50 0h17m-8 4h26m-16 5h20m-14 4h6m-3 5h15" stroke="#dfaa76" fill="none"/>
+ <g class="ferry">
+  <path d="M251 137h56l-8 6h-44z" fill="#112734" stroke="#8fbfc0"/><path d="M258 136v-5h7v-5h11v-3h9v4h6v5h9l3 4z" fill="#d8e5db"/>
+  <path d="M280 116v9m-5-6h11m-17 11h19m-27 4h34" stroke="#b9d1ce"/><path d="M269 129h19m-27 5h35" stroke="#2c4e59" stroke-dasharray="3 2" stroke-width="2"/>
+  <path d="M281 118v-5l7 2z" fill="#ff7753"/><path d="M194 145h114m-83 4h38m-57 0h11" stroke="#b5d7d0" fill="none" opacity=".75"/>
+ </g>
+</svg>
+<strong>DataWorld<span> Canada</span></strong>
+<p id="phase">Preparing the city</p>
+<span class="soundings" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</div></div></main>
+<noscript>Enable JavaScript to explore DataWorld Canada.</noscript>
+<script type="application/octet-stream" id="file:data/care.json" data-path="data/care.json.bin?v=c21079522836" data-gz data-bytes="229877"></script>
+<script type="application/octet-stream" id="file:data/cargo.json" data-path="data/cargo.json.bin?v=98fecd396557" data-gz data-bytes="4895"></script>
+<script type="application/octet-stream" id="file:data/crossings.json" data-path="data/crossings.json.bin?v=353520cd2b9c" data-gz data-bytes="6745"></script>
+<script type="application/octet-stream" id="file:data/dispatch.json" data-path="data/dispatch.json.bin?v=d61a1392e328" data-gz data-bytes="1338471"></script>
+<script type="application/octet-stream" id="file:data/events-bus.json" data-path="data/events-bus.json.bin?v=31e1a1e5de6f" data-gz data-bytes="2712376"></script>
+<script type="application/octet-stream" id="file:data/events-metro.json" data-path="data/events-metro.json.bin?v=788fda2112a5" data-gz data-bytes="936256"></script>
+<script type="application/octet-stream" id="file:data/events-streetcar.json" data-path="data/events-streetcar.json.bin?v=856d1938857e" data-gz data-bytes="661798"></script>
+<script type="application/octet-stream" id="file:data/finance.json" data-path="data/finance.json.bin?v=5d6075225622" data-gz data-bytes="502221"></script>
+<script type="application/octet-stream" id="file:data/housing.json" data-path="data/housing.json.bin?v=4707e17e2187" data-gz data-bytes="407639"></script>
+<script type="application/octet-stream" id="file:data/jobs.json" data-path="data/jobs.json.bin?v=ced7b0bdcae1" data-gz data-bytes="2070740"></script>
+<script type="application/octet-stream" id="file:data/market.json" data-path="data/market.json.bin?v=fe0e8f226174" data-gz data-bytes="931999"></script>
+<script type="application/octet-stream" id="file:data/quay.json" data-path="data/quay.json.bin?v=8aa4707d7415" data-gz data-bytes="228700"></script>
+<script type="application/octet-stream" id="file:data/signals.json" data-path="data/signals.json.bin?v=8192810edf00" data-gz data-bytes="12884"></script>
+<script type="application/octet-stream" id="file:data/study.json" data-path="data/study.json.bin?v=ccf054097076" data-gz data-bytes="2853"></script>
+<script type="application/octet-stream" id="file:data/territory.json" data-path="data/territory.json.bin?v=e649b1c44d63" data-gz data-bytes="66217"></script>
+<script type="application/octet-stream" id="file:data/timetable.json" data-path="data/timetable.json.bin?v=4bb8914da2f6" data-gz data-bytes="97404"></script>
+<script type="application/octet-stream" id="file:data/toronto.json" data-path="data/toronto.json.bin?v=f011b0bfe9ce" data-gz data-bytes="557101"></script>
+<script type="application/octet-stream" id="file:data/trade-nodes.json" data-path="data/trade-nodes.json.bin?v=9d12d11a090f" data-gz data-bytes="818"></script>
+<script type="application/octet-stream" id="file:data/partners.json" data-path="data/partners.json.bin?v=b95015e6021f" data-gz data-bytes="811948"></script>
+<script type="application/octet-stream" id="file:data/trade.json" data-path="data/trade.json.bin?v=f3d13867c623" data-gz data-bytes="751251"></script>
+<script type="application/octet-stream" id="file:data/transit-peak.json" data-path="data/transit-peak.json.bin?v=ba69096db7ce" data-gz data-bytes="36730"></script>
+<script type="application/octet-stream" id="file:data/transit.json" data-path="data/transit.json.bin?v=228b58bcedb6" data-gz data-bytes="68755"></script>
+<script type="application/octet-stream" id="file:data/nlp/care.json" data-path="data/nlp/care.json.bin?v=fb77edfc5967" data-gz data-bytes="86046"></script>
+<script type="application/octet-stream" id="file:data/nlp/finance.json" data-path="data/nlp/finance.json.bin?v=c8ddc380b31f" data-gz data-bytes="72238"></script>
+<script type="application/octet-stream" id="file:data/nlp/housing.json" data-path="data/nlp/housing.json.bin?v=4739d9a7293a" data-gz data-bytes="142311"></script>
+<script type="application/octet-stream" id="file:data/nlp/jobs.json" data-path="data/nlp/jobs.json.bin?v=47c1190488b3" data-gz data-bytes="173651"></script>
+<script type="application/octet-stream" id="file:data/nlp/market.json" data-path="data/nlp/market.json.bin?v=98ab1611dd04" data-gz data-bytes="100821"></script>
+<script type="application/octet-stream" id="file:data/nlp/trade.json" data-path="data/nlp/trade.json.bin?v=0ee0e4a935e3" data-gz data-bytes="71440"></script>
+<script type="application/octet-stream" id="file:data/nlp/transit.json" data-path="data/nlp/transit.json.bin?v=a5cdd4593f38" data-gz data-bytes="138810"></script>
+<script type="application/octet-stream" id="file:assets/steel.hdr" data-path="assets/steel.hdr.bin?v=9256ec6efbb8" data-gz data-bytes="1840705"></script>
+<script type="application/octet-stream" id="file:assets/garden.bin" data-path="assets/garden.bin.bin?v=9f23976e952c" data-gz data-bytes="584078"></script>
+<script type="application/octet-stream" id="file:assets/boughs.bin" data-path="assets/boughs.bin?v=0be04e917ed9"></script>
+<script type="application/octet-stream" id="file:assets/commuters.bin" data-path="assets/commuters.bin?v=6a7eaf0e1703"></script>
+<script type="application/octet-stream" id="file:assets/grove.bin" data-path="assets/grove.bin.bin?v=ab2c758db76c" data-gz data-bytes="82962"></script>
+<script type="application/octet-stream" id="file:assets/northshore.bin" data-path="assets/northshore.bin.bin?v=5089abc4a648" data-gz data-bytes="438330"></script>
+<script type="application/octet-stream" id="file:assets/swell.webp" data-path="assets/swell.webp?v=6c3efbfffc41"></script>
+<script type="application/octet-stream" id="file:assets/leaf.webp" data-path="assets/leaf.webp?v=76e7266b0a0c"></script>
+<script type="application/octet-stream" id="file:assets/berry.webp" data-path="assets/berry.webp?v=97698dd7c7f8"></script>
+<script type="application/octet-stream" id="file:assets/rye.webp" data-path="assets/rye.webp?v=a74e8578bb3c"></script>
+<script type="application/octet-stream" id="file:assets/cedar.webp" data-path="assets/cedar.webp?v=27e35666811c"></script>
+<script type="application/octet-stream" id="file:assets/relief.webp" data-path="assets/relief.webp?v=37176e567324"></script>
+<script type="application/octet-stream" id="file:assets/paving/road-c.webp" data-path="assets/paving/road-c.webp?v=556ece915d87"></script>
+<script type="application/octet-stream" id="file:assets/road-n.jpg" data-path="assets/road-n.jpg?v=42a1c381b532"></script>
+<script type="application/octet-stream" id="file:assets/paving/road-r.webp" data-path="assets/paving/road-r.webp?v=d7c15da8c791"></script>
+<script type="application/octet-stream" id="file:assets/paving/slab-c.webp" data-path="assets/paving/slab-c.webp?v=df0c94c7afe8"></script>
+<script type="application/octet-stream" id="file:assets/paving/slab-n.webp" data-path="assets/paving/slab-n.webp?v=476423df6657"></script>
+<script type="application/octet-stream" id="file:assets/paving/slab-r.webp" data-path="assets/paving/slab-r.webp?v=56589a072b9a"></script>
+<script type="application/octet-stream" id="file:assets/paving/cast-c.webp" data-path="assets/paving/cast-c.webp?v=f0bdc0519406"></script>
+<script type="application/octet-stream" id="file:assets/paving/cast-n.webp" data-path="assets/paving/cast-n.webp?v=10c5a4a6f9ef"></script>
+<script type="application/octet-stream" id="file:assets/paving/cast-r.webp" data-path="assets/paving/cast-r.webp?v=3772aa092165"></script>
+<script type="application/octet-stream" id="file:assets/paving/brick-c.webp" data-path="assets/paving/brick-c.webp?v=6e0c51b652b1"></script>
+<script type="application/octet-stream" id="file:assets/brick-n.jpg" data-path="assets/brick-n.jpg?v=8afbe3919308"></script>
+<script type="application/octet-stream" id="file:assets/paving/brick-r.webp" data-path="assets/paving/brick-r.webp?v=ba5a9e30f9ea"></script>
+<script type="application/octet-stream" id="file:assets/grove-c.jpg" data-path="assets/grove-c.jpg?v=caaecab9ab8f"></script>
+<script type="application/octet-stream" id="file:assets/grove-n.jpg" data-path="assets/grove-n.jpg?v=01c789cbfd6c"></script>
+<script type="application/octet-stream" id="file:assets/dock-c.webp" data-path="assets/dock-c.webp?v=4f062d573f6c"></script>
+<script type="application/octet-stream" id="file:assets/dock-n.webp" data-path="assets/dock-n.webp?v=405beef43aec"></script>
+<script type="application/octet-stream" id="file:assets/dock-r.webp" data-path="assets/dock-r.webp?v=05cb77dfbd99"></script>
+<script type="application/octet-stream" id="file:assets/turf-c.webp" data-path="assets/turf-c.webp?v=c2fccaa608da"></script>
+<script type="application/octet-stream" id="file:assets/turf-n.webp" data-path="assets/turf-n.webp?v=0e3e892b7252"></script>
+<script type="application/octet-stream" id="file:assets/turf-r.webp" data-path="assets/turf-r.webp?v=17bedefa8538"></script>
+<script type="application/octet-stream" id="file:assets/places/care.webp" data-path="assets/places/care.webp?v=2da074d5951d"></script>
+<script type="application/octet-stream" id="file:assets/places/finance.webp" data-path="assets/places/finance.webp?v=c9249605d9a2"></script>
+<script type="application/octet-stream" id="file:assets/places/housing.webp" data-path="assets/places/housing.webp?v=b5430f0f498e"></script>
+<script type="application/octet-stream" id="file:assets/places/jobs.webp" data-path="assets/places/jobs.webp?v=3b448d901f69"></script>
+<script type="application/octet-stream" id="file:assets/places/market.webp" data-path="assets/places/market.webp?v=08549f7a3053"></script>
+<script type="application/octet-stream" id="file:assets/places/trade.webp" data-path="assets/places/trade.webp?v=b3a6fe198617"></script>
+<script type="application/octet-stream" id="file:assets/places/transit.webp" data-path="assets/places/transit.webp?v=02efb30fead8"></script>
+<script type="application/octet-stream" id="file:assets/places/prediction.webp" data-path="assets/places/prediction.webp?v=6a8b1d4d81cd"></script>
+<script type="application/octet-stream" id="file:assets/alex.mesh" data-path="assets/alex.mesh?v=c72125c5ed74"></script>
+<script type="application/octet-stream" id="file:assets/sasha.mesh" data-path="assets/sasha.mesh?v=c5ee5c3272b2"></script>
+<script type="application/octet-stream" id="file:assets/taylor.mesh" data-path="assets/taylor.mesh?v=2b2bbf391506"></script>
+<script type="application/octet-stream" id="file:assets/max.mesh" data-path="assets/max.mesh?v=1495dff199f8"></script>
+<script type="application/octet-stream" id="file:assets/rhea.mesh" data-path="assets/rhea.mesh?v=9d16ccc3e3b3"></script>
+<script type="application/octet-stream" id="file:assets/nico.mesh" data-path="assets/nico.mesh?v=6e9e25f22810"></script>
+<script type="application/octet-stream" id="file:assets/eyes.webp" data-path="assets/eyes.webp?v=54c4391cd030"></script>
+<script type="application/octet-stream" id="file:assets/normal-female_casualsuit01.webp" data-path="assets/normal-female_casualsuit01.webp?v=d107358e68db"></script>
+<script type="application/octet-stream" id="file:assets/normal-female_elegantsuit01.webp" data-path="assets/normal-female_elegantsuit01.webp?v=c9eca8337b6b"></script>
+<script type="application/octet-stream" id="file:assets/normal-female_sportsuit01.webp" data-path="assets/normal-female_sportsuit01.webp?v=fce06531e92c"></script>
+<script type="application/octet-stream" id="file:assets/normal-male_casualsuit01.webp" data-path="assets/normal-male_casualsuit01.webp?v=e5cdb9f1808e"></script>
+<script type="application/octet-stream" id="file:assets/normal-male_casualsuit04.webp" data-path="assets/normal-male_casualsuit04.webp?v=019df8db6453"></script>
+<script type="application/octet-stream" id="file:assets/normal-male_casualsuit05.webp" data-path="assets/normal-male_casualsuit05.webp?v=d3ee66285f83"></script>
+<script type="application/octet-stream" id="file:assets/skin-young_african_female.webp" data-path="assets/skin-young_african_female.webp?v=83fb8f2d0a49"></script>
+<script type="application/octet-stream" id="file:assets/skin-young_asian_male.webp" data-path="assets/skin-young_asian_male.webp?v=4d11d1fefb81"></script>
+<script type="application/octet-stream" id="file:assets/skin-young_caucasian_female.webp" data-path="assets/skin-young_caucasian_female.webp?v=cfeb9c1f4567"></script>
+<script type="application/octet-stream" id="file:assets/skin-young_caucasian_male.webp" data-path="assets/skin-young_caucasian_male.webp?v=656da11440bd"></script>
+<script type="application/octet-stream" id="file:assets/wear-bob01.webp" data-path="assets/wear-bob01.webp?v=601f481b08b1"></script>
+<script type="application/octet-stream" id="file:assets/wear-eyebrow005.webp" data-path="assets/wear-eyebrow005.webp?v=3487b2a6a9e9"></script>
+<script type="application/octet-stream" id="file:assets/wear-eyebrow006.webp" data-path="assets/wear-eyebrow006.webp?v=38284a643ec4"></script>
+<script type="application/octet-stream" id="file:assets/wear-eyebrow009.webp" data-path="assets/wear-eyebrow009.webp?v=455baa5c77d0"></script>
+<script type="application/octet-stream" id="file:assets/wear-female_casualsuit01.webp" data-path="assets/wear-female_casualsuit01.webp?v=63586ba9c9cd"></script>
+<script type="application/octet-stream" id="file:assets/wear-female_elegantsuit01.webp" data-path="assets/wear-female_elegantsuit01.webp?v=475deadba89f"></script>
+<script type="application/octet-stream" id="file:assets/wear-female_sportsuit01.webp" data-path="assets/wear-female_sportsuit01.webp?v=2f4e58fff157"></script>
+<script type="application/octet-stream" id="file:assets/wear-male_casualsuit01.webp" data-path="assets/wear-male_casualsuit01.webp?v=ce1fd3bd2b73"></script>
+<script type="application/octet-stream" id="file:assets/wear-male_casualsuit04.webp" data-path="assets/wear-male_casualsuit04.webp?v=32d8d704697a"></script>
+<script type="application/octet-stream" id="file:assets/wear-male_casualsuit05.webp" data-path="assets/wear-male_casualsuit05.webp?v=4d598b124a11"></script>
+<script type="application/octet-stream" id="file:assets/wear-ponytail01.webp" data-path="assets/wear-ponytail01.webp?v=ee550b7e7269"></script>
+<script type="application/octet-stream" id="file:assets/wear-shoes01.webp" data-path="assets/wear-shoes01.webp?v=24296c8e85af"></script>
+<script type="application/octet-stream" id="file:assets/wear-shoes03.webp" data-path="assets/wear-shoes03.webp?v=56a71f4bb161"></script>
+<script type="application/octet-stream" id="file:assets/wear-shoes05.webp" data-path="assets/wear-shoes05.webp?v=b3f97808cfe2"></script>
+<script type="application/octet-stream" id="file:assets/wear-short01.webp" data-path="assets/wear-short01.webp?v=2507e1edb00b"></script>
+<script type="application/octet-stream" id="file:assets/wear-short02.webp" data-path="assets/wear-short02.webp?v=3c137c3309fb"></script>
+<script src="city.js?v=f9f6cc4197f0"></script></body></html>
